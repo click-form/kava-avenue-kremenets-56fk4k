@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню — Кава Авеню</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" data-i18n="brand_name">Кава Авеню</a>
+      <nav class="main-nav">
+        <a href="index.html" data-i18n="nav_home">Головна</a>
+        <a href="about.html" data-i18n="nav_about">Про нас</a>
+        <a href="services.html" class="active" data-i18n="nav_services">Меню</a>
+        <a href="gallery.html" data-i18n="nav_gallery">Галерея</a>
+        <a href="contacts.html" data-i18n="nav_contacts">Контакти</a>
+      </nav>
+      <div class="lang-switch">
+        <button data-lang="uk" class="active">UA</button>
+        <button data-lang="ru">RU</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="mobile-toggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <header class="page-header">
+        <h1 data-i18n="services_h1">Меню</h1>
+      </header>
+      <ul class="menu-list">
+        <li>
+          <span class="menu-item-name" data-i18n="menu_item_1">Кава</span>
+          <span class="menu-item-desc" data-i18n="menu_item_1_desc">Класичні позиції на основі еспресо</span>
+        </li>
+        <li>
+          <span class="menu-item-name" data-i18n="menu_item_2">Кавові напої</span>
+          <span class="menu-item-desc" data-i18n="menu_item_2_desc">Напої з молоком та авторські варіації</span>
+        </li>
+        <li>
+          <span class="menu-item-name" data-i18n="menu_item_3">Десерти</span>
+          <span class="menu-item-desc" data-i18n="menu_item_3_desc">Свіжі десерти до кави</span>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p data-i18n="footer_copy">&copy; Кава Авеню. вулиця Шевченка, 2, Кременець.</p>
+      <p>+380 97 103 1030</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
